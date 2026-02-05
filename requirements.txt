@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly
+fpdf2
+pillow
+qiskit
+qiskit-aer
+scikit-learn
+numpy
